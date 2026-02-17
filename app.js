@@ -45,6 +45,8 @@ const colaboradores = [
     {nombre: "Jorge Cruz", twitter:"@IDon'tHave"},
     {nombre: "Juan Morales", instagram:"@jmorales"}, 
     {nombre: "Juan Morales", instagram:"@jmorales"}, 
+    {nombre: "Juan Morales", instagram:"@jmorales"}, 
+     {nombre: "Juan Morales", instagram:"@jmorales"}, 
     {nombre: "Juan Morales", instagram:"@jmorales"}
 ];
 
