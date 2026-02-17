@@ -1,7 +1,7 @@
 /*
   app.js
-UN NUEVO CAMBIO PAR ACA 
   Esta aplcación imprime los nombre de los colaboradores que se meten al repositorio en Github y abren un pull request.
+  SIN CAMBIOS
 */
 const colaboradores = [
   {nombre: "Laura AC", twitter: "@lac"}, 
@@ -45,7 +45,7 @@ const colaboradores = [
     {nombre: "Jorge Cruz", twitter:"@IDon'tHave"},
     {nombre: "Juan Morales", instagram:"@jmorales"}, 
     {nombre: "Juan Morales", instagram:"@jmorales"}, 
-    {nombre: "Juan Morales", instagram:"@jmorales"},,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+    {nombre: "Juan Morales", instagram:"@jmorales"}
 ];
 
 console.log('Esta es la lista de colaboradores en este proyecto');
